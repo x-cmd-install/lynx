@@ -14,14 +14,14 @@ x install lynx
 
 ## Code insight
 
-Total: **1,847,012** lines of code across **9130** files in the top 5 languages.
+Total: **1,849,404** lines of code across **9133** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 769,593 | 52,024 | 106,692 | 3072 |
-| CHeader | 251,461 | 62,061 | 68,475 | 3775 |
-| Json | 178,155 | 0 | 40 | 434 |
-| Java | 168,711 | 20,213 | 25,289 | 1117 |
+| Cpp | 771,268 | 52,212 | 106,797 | 3074 |
+| CHeader | 251,615 | 62,115 | 68,501 | 3776 |
+| Json | 178,174 | 0 | 40 | 434 |
+| Java | 168,932 | 20,212 | 25,311 | 1117 |
 | Python | 163,415 | 14,986 | 22,538 | 732 |
 
 ## Source
@@ -33,39 +33,47 @@ Total: **1,847,012** lines of code across **9130** files in the top 5 languages.
 ## Release
 
 - **Latest**: `4.3.0` (2026-12-14)
-- **Last commit**: 2026-12-14
-- **Assets in release**: 33
+- **Last commit**: 2026-12-15
+- **Assets in release**: 47
 
 ## Popularity
 
-- **Stars**: 15,322 · **Forks**: 579 · **Open issues**: 563 · **Contributors**: 128
+- **Stars**: 15,323 · **Forks**: 579 · **Open issues**: 566 · **Contributors**: 128
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 7581 · **Open PRs**: 1206 · **Closed issues**: 272 · **Open issues**: 291 · **Commits**: 6747
+- **Releases**: 31 · **Merged PRs**: 7601 · **Open PRs**: 1204 · **Closed issues**: 272 · **Open issues**: 294 · **Commits**: 6760
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 557 | 196 | 3 | 17 | 288 |
-| last60d | 2026-10-15 | 4 | 1195 | 276 | 8 | 31 | 748 |
-| 90d | 2026-09-15 | 4 | 1685 | 346 | 12 | 35 | 1042 |
-| last180d | 2026-06-17 | 11 | 3346 | 574 | 34 | 107 | 2199 |
-| 360d | 2025-12-19 | 18 | 5697 | 960 | 57 | 149 | 3982 |
-| last720d | 2024-12-24 | 31 | 7576 | 1206 | 271 | 291 | 6747 |
+| 30d | 2026-11-15 | 1 | 573 | 192 | 3 | 18 | 301 |
+| last60d | 2026-10-16 | 4 | 1201 | 270 | 8 | 34 | 761 |
+| 90d | 2026-09-16 | 4 | 1678 | 337 | 12 | 38 | 1055 |
+| last180d | 2026-06-18 | 11 | 3350 | 570 | 33 | 110 | 2212 |
+| 360d | 2025-12-20 | 18 | 5717 | 957 | 57 | 152 | 3995 |
+| last720d | 2024-12-25 | 31 | 7596 | 1204 | 271 | 294 | 6760 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [AnimaX-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/AnimaX-4.3.0.xcframework.zip) | 103.2 MiB | `other` |
+| [BaseDevtool-4.3.0-dev.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/BaseDevtool-4.3.0-dev.zip) | 3.1 MiB | `other` |
 | [BaseDevtool-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/BaseDevtool-4.3.0.xcframework.zip) | 6.1 MiB | `other` |
+| [BaseDevtool-4.3.0.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/BaseDevtool-4.3.0.zip) | 3.1 MiB | `other` |
 | [DebugRouter-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/DebugRouter-4.3.0.xcframework.zip) | 9.6 MiB | `other` |
 | [libwebp-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/libwebp-4.3.0.xcframework.zip) | 3.5 MiB | `other` |
+| [Lynx-4.3.0-dev.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/Lynx-4.3.0-dev.zip) | 8.5 MiB | `other` |
 | [Lynx-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/Lynx-4.3.0.xcframework.zip) | 894.8 MiB | `other` |
+| [Lynx-4.3.0.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/Lynx-4.3.0.zip) | 7.5 MiB | `other` |
+| [LynxBase-4.3.0-dev.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxBase-4.3.0-dev.zip) | 3.2 MiB | `other` |
 | [LynxBase-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxBase-4.3.0.xcframework.zip) | 7.2 MiB | `other` |
+| [LynxBase-4.3.0.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxBase-4.3.0.zip) | 3.2 MiB | `other` |
+| [LynxDevtool-4.3.0-dev.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxDevtool-4.3.0-dev.zip) | 5.6 MiB | `other` |
 | [LynxDevtool-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxDevtool-4.3.0.xcframework.zip) | 226.0 MiB | `other` |
+| [LynxDevtool-4.3.0.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxDevtool-4.3.0.zip) | 5.6 MiB | `other` |
 | [LynxExplorer-arm64.app.tar.gz](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxExplorer-arm64.app.tar.gz) | 27.6 MiB | `native/linux/arm64` |
 | [LynxExplorer-macos-arm64.app.tar.gz](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxExplorer-macos-arm64.app.tar.gz) | 16.6 MiB | `native/darwin/arm64` |
 | [LynxExplorer-macos-x64.app.tar.gz](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxExplorer-macos-x64.app.tar.gz) | 16.5 MiB | `native/darwin/x64` |
@@ -73,8 +81,12 @@ Total: **1,847,012** lines of code across **9130** files in the top 5 languages.
 | [LynxExplorer-windows-x64.tar.gz](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxExplorer-windows-x64.tar.gz) | 18.3 MiB | `native/win/x64` |
 | [LynxExplorer-windows-x86.tar.gz](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxExplorer-windows-x86.tar.gz) | 17.5 MiB | `native/win/x64` |
 | [LynxExplorer-x86_64.app.tar.gz](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxExplorer-x86_64.app.tar.gz) | 27.2 MiB | `native/linux/x64` |
+| [LynxService-4.3.0-dev.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxService-4.3.0-dev.zip) | 2.7 MiB | `other` |
 | [LynxService-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxService-4.3.0.xcframework.zip) | 223.2 KiB | `other` |
+| [LynxService-4.3.0.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxService-4.3.0.zip) | 2.7 MiB | `other` |
+| [LynxServiceAPI-4.3.0-dev.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxServiceAPI-4.3.0-dev.zip) | 2.7 MiB | `other` |
 | [LynxServiceAPI-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxServiceAPI-4.3.0.xcframework.zip) | 210.6 KiB | `other` |
+| [LynxServiceAPI-4.3.0.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxServiceAPI-4.3.0.zip) | 2.7 MiB | `other` |
 | [LynxTextra-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxTextra-4.3.0.xcframework.zip) | 13.1 MiB | `other` |
 | [lynx_sdk_linux_x64.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/lynx_sdk_linux_x64.zip) | 15.8 MiB | `other` |
 | [lynx_sdk_linux_x64.zip.sha256](https://github.com/lynx-family/lynx/releases/download/4.3.0/lynx_sdk_linux_x64.zip.sha256) | 89 B | `other` |
@@ -91,7 +103,9 @@ Total: **1,847,012** lines of code across **9130** files in the top 5 languages.
 | [skity-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/skity-4.3.0.xcframework.zip) | 7.9 MiB | `other` |
 | [SocketRocket-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/SocketRocket-4.3.0.xcframework.zip) | 468.0 KiB | `other` |
 | [SSZipArchive-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/SSZipArchive-4.3.0.xcframework.zip) | 655.1 KiB | `other` |
+| [XElement-4.3.0-dev.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/XElement-4.3.0-dev.zip) | 2.9 MiB | `other` |
 | [XElement-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/XElement-4.3.0.xcframework.zip) | 3.2 MiB | `other` |
+| [XElement-4.3.0.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/XElement-4.3.0.zip) | 2.9 MiB | `other` |
 
 ## Improve this data
 
@@ -102,4 +116,4 @@ Install metadata for lynx lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:49:14Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:21:32Z._

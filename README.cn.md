@@ -14,14 +14,14 @@ x install lynx
 
 ## 代码洞察
 
-合计: **1,847,012** 行代码（覆盖前 5 种语言、共 **9130** 个文件）。
+合计: **1,849,404** 行代码（覆盖前 5 种语言、共 **9133** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Cpp | 769,593 | 52,024 | 106,692 | 3072 |
-| CHeader | 251,461 | 62,061 | 68,475 | 3775 |
-| Json | 178,155 | 0 | 40 | 434 |
-| Java | 168,711 | 20,213 | 25,289 | 1117 |
+| Cpp | 771,268 | 52,212 | 106,797 | 3074 |
+| CHeader | 251,615 | 62,115 | 68,501 | 3776 |
+| Json | 178,174 | 0 | 40 | 434 |
+| Java | 168,932 | 20,212 | 25,311 | 1117 |
 | Python | 163,415 | 14,986 | 22,538 | 732 |
 
 ## 源代码
@@ -33,39 +33,47 @@ x install lynx
 ## 发布
 
 - **最新版本**: `4.3.0` (2026-12-14)
-- **最近提交**: 2026-12-14
-- **Release 含资产**: 33 个
+- **最近提交**: 2026-12-15
+- **Release 含资产**: 47 个
 
 ## 流行度
 
-- **Star**: 15,322 · **Fork**: 579 · **开放 issue**: 563 · **贡献者**: 128
+- **Star**: 15,323 · **Fork**: 579 · **开放 issue**: 566 · **贡献者**: 128
 
 ## 累计统计
 
-- **发布数**: 31 · **已合并 PR**: 7581 · **开放 PR**: 1206 · **已关闭 issue**: 272 · **开放 issue**: 291 · **提交数**: 6747
+- **发布数**: 31 · **已合并 PR**: 7601 · **开放 PR**: 1204 · **已关闭 issue**: 272 · **开放 issue**: 294 · **提交数**: 6760
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 557 | 196 | 3 | 17 | 288 |
-| last60d | 2026-10-15 | 4 | 1195 | 276 | 8 | 31 | 748 |
-| 90d | 2026-09-15 | 4 | 1685 | 346 | 12 | 35 | 1042 |
-| last180d | 2026-06-17 | 11 | 3346 | 574 | 34 | 107 | 2199 |
-| 360d | 2025-12-19 | 18 | 5697 | 960 | 57 | 149 | 3982 |
-| last720d | 2024-12-24 | 31 | 7576 | 1206 | 271 | 291 | 6747 |
+| 30d | 2026-11-15 | 1 | 573 | 192 | 3 | 18 | 301 |
+| last60d | 2026-10-16 | 4 | 1201 | 270 | 8 | 34 | 761 |
+| 90d | 2026-09-16 | 4 | 1678 | 337 | 12 | 38 | 1055 |
+| last180d | 2026-06-18 | 11 | 3350 | 570 | 33 | 110 | 2212 |
+| 360d | 2025-12-20 | 18 | 5717 | 957 | 57 | 152 | 3995 |
+| last720d | 2024-12-25 | 31 | 7596 | 1204 | 271 | 294 | 6760 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
 | [AnimaX-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/AnimaX-4.3.0.xcframework.zip) | 103.2 MiB | `other` |
+| [BaseDevtool-4.3.0-dev.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/BaseDevtool-4.3.0-dev.zip) | 3.1 MiB | `other` |
 | [BaseDevtool-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/BaseDevtool-4.3.0.xcframework.zip) | 6.1 MiB | `other` |
+| [BaseDevtool-4.3.0.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/BaseDevtool-4.3.0.zip) | 3.1 MiB | `other` |
 | [DebugRouter-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/DebugRouter-4.3.0.xcframework.zip) | 9.6 MiB | `other` |
 | [libwebp-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/libwebp-4.3.0.xcframework.zip) | 3.5 MiB | `other` |
+| [Lynx-4.3.0-dev.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/Lynx-4.3.0-dev.zip) | 8.5 MiB | `other` |
 | [Lynx-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/Lynx-4.3.0.xcframework.zip) | 894.8 MiB | `other` |
+| [Lynx-4.3.0.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/Lynx-4.3.0.zip) | 7.5 MiB | `other` |
+| [LynxBase-4.3.0-dev.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxBase-4.3.0-dev.zip) | 3.2 MiB | `other` |
 | [LynxBase-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxBase-4.3.0.xcframework.zip) | 7.2 MiB | `other` |
+| [LynxBase-4.3.0.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxBase-4.3.0.zip) | 3.2 MiB | `other` |
+| [LynxDevtool-4.3.0-dev.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxDevtool-4.3.0-dev.zip) | 5.6 MiB | `other` |
 | [LynxDevtool-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxDevtool-4.3.0.xcframework.zip) | 226.0 MiB | `other` |
+| [LynxDevtool-4.3.0.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxDevtool-4.3.0.zip) | 5.6 MiB | `other` |
 | [LynxExplorer-arm64.app.tar.gz](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxExplorer-arm64.app.tar.gz) | 27.6 MiB | `native/linux/arm64` |
 | [LynxExplorer-macos-arm64.app.tar.gz](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxExplorer-macos-arm64.app.tar.gz) | 16.6 MiB | `native/darwin/arm64` |
 | [LynxExplorer-macos-x64.app.tar.gz](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxExplorer-macos-x64.app.tar.gz) | 16.5 MiB | `native/darwin/x64` |
@@ -73,8 +81,12 @@ x install lynx
 | [LynxExplorer-windows-x64.tar.gz](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxExplorer-windows-x64.tar.gz) | 18.3 MiB | `native/win/x64` |
 | [LynxExplorer-windows-x86.tar.gz](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxExplorer-windows-x86.tar.gz) | 17.5 MiB | `native/win/x64` |
 | [LynxExplorer-x86_64.app.tar.gz](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxExplorer-x86_64.app.tar.gz) | 27.2 MiB | `native/linux/x64` |
+| [LynxService-4.3.0-dev.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxService-4.3.0-dev.zip) | 2.7 MiB | `other` |
 | [LynxService-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxService-4.3.0.xcframework.zip) | 223.2 KiB | `other` |
+| [LynxService-4.3.0.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxService-4.3.0.zip) | 2.7 MiB | `other` |
+| [LynxServiceAPI-4.3.0-dev.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxServiceAPI-4.3.0-dev.zip) | 2.7 MiB | `other` |
 | [LynxServiceAPI-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxServiceAPI-4.3.0.xcframework.zip) | 210.6 KiB | `other` |
+| [LynxServiceAPI-4.3.0.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxServiceAPI-4.3.0.zip) | 2.7 MiB | `other` |
 | [LynxTextra-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxTextra-4.3.0.xcframework.zip) | 13.1 MiB | `other` |
 | [lynx_sdk_linux_x64.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/lynx_sdk_linux_x64.zip) | 15.8 MiB | `other` |
 | [lynx_sdk_linux_x64.zip.sha256](https://github.com/lynx-family/lynx/releases/download/4.3.0/lynx_sdk_linux_x64.zip.sha256) | 89 B | `other` |
@@ -91,7 +103,9 @@ x install lynx
 | [skity-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/skity-4.3.0.xcframework.zip) | 7.9 MiB | `other` |
 | [SocketRocket-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/SocketRocket-4.3.0.xcframework.zip) | 468.0 KiB | `other` |
 | [SSZipArchive-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/SSZipArchive-4.3.0.xcframework.zip) | 655.1 KiB | `other` |
+| [XElement-4.3.0-dev.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/XElement-4.3.0-dev.zip) | 2.9 MiB | `other` |
 | [XElement-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/XElement-4.3.0.xcframework.zip) | 3.2 MiB | `other` |
+| [XElement-4.3.0.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/XElement-4.3.0.zip) | 2.9 MiB | `other` |
 
 ## 改进这些数据
 
@@ -102,4 +116,4 @@ lynx 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T15:49:16Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T21:21:34Z._
