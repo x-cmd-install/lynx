@@ -14,14 +14,14 @@ x install lynx
 
 ## Code insight
 
-Total: **1,850,632** lines of code across **9134** files in the top 5 languages.
+Total: **1,853,963** lines of code across **9143** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 772,016 | 52,259 | 106,881 | 3075 |
-| CHeader | 251,764 | 62,123 | 68,510 | 3776 |
+| Cpp | 773,614 | 52,317 | 106,988 | 3079 |
+| CHeader | 252,673 | 62,155 | 68,579 | 3779 |
 | Json | 178,174 | 0 | 40 | 434 |
-| Java | 168,941 | 20,214 | 25,314 | 1117 |
+| Java | 169,548 | 20,245 | 25,384 | 1119 |
 | Python | 163,415 | 14,986 | 22,538 | 732 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **1,850,632** lines of code across **9134** files in the top 5 languages.
 ## Release
 
 - **Latest**: `4.3.0` (2026-12-14)
-- **Last commit**: 2026-12-16
-- **Assets in release**: 47
+- **Last commit**: 2026-12-18
+- **Assets in release**: 48
 
 ## Popularity
 
-- **Stars**: 15,322 · **Forks**: 579 · **Open issues**: 566 · **Contributors**: 130
+- **Stars**: 15,322 · **Forks**: 578 · **Open issues**: 568 · **Contributors**: 131
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 7626 · **Open PRs**: 1210 · **Closed issues**: 272 · **Open issues**: 294 · **Commits**: 6777
+- **Releases**: 31 · **Merged PRs**: 7662 · **Open PRs**: 1217 · **Closed issues**: 272 · **Open issues**: 296 · **Commits**: 6799
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 568 | 192 | 2 | 18 | 318 |
-| last60d | 2026-10-17 | 4 | 1225 | 276 | 8 | 34 | 778 |
-| 90d | 2026-09-17 | 4 | 1663 | 338 | 12 | 38 | 1072 |
-| last180d | 2026-06-19 | 11 | 3374 | 576 | 33 | 110 | 2229 |
-| 360d | 2025-12-21 | 18 | 5742 | 963 | 57 | 152 | 4012 |
-| last720d | 2024-12-26 | 31 | 7621 | 1210 | 271 | 294 | 6777 |
+| 30d | 2026-11-18 | 1 | 534 | 188 | 1 | 19 | 340 |
+| last60d | 2026-10-19 | 4 | 1239 | 282 | 8 | 36 | 800 |
+| 90d | 2026-09-19 | 4 | 1669 | 339 | 11 | 40 | 1094 |
+| last180d | 2026-06-21 | 11 | 3410 | 582 | 33 | 112 | 2251 |
+| 360d | 2025-12-23 | 18 | 5739 | 970 | 56 | 154 | 4034 |
+| last720d | 2024-12-28 | 31 | 7657 | 1217 | 271 | 296 | 6799 |
 
 ## Release assets
 
@@ -88,6 +88,7 @@ Total: **1,850,632** lines of code across **9134** files in the top 5 languages.
 | [LynxServiceAPI-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxServiceAPI-4.3.0.xcframework.zip) | 210.6 KiB | `other` |
 | [LynxServiceAPI-4.3.0.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxServiceAPI-4.3.0.zip) | 2.7 MiB | `other` |
 | [LynxTextra-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/LynxTextra-4.3.0.xcframework.zip) | 13.1 MiB | `other` |
+| [lynx_explorer-default-unsigned.hap](https://github.com/lynx-family/lynx/releases/download/4.3.0/lynx_explorer-default-unsigned.hap) | 60.2 MiB | `other` |
 | [lynx_sdk_linux_x64.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/lynx_sdk_linux_x64.zip) | 15.8 MiB | `other` |
 | [lynx_sdk_linux_x64.zip.sha256](https://github.com/lynx-family/lynx/releases/download/4.3.0/lynx_sdk_linux_x64.zip.sha256) | 89 B | `other` |
 | [lynx_sdk_macos_arm64.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/lynx_sdk_macos_arm64.zip) | 12.6 MiB | `native/darwin/arm64` |
@@ -107,6 +108,25 @@ Total: **1,850,632** lines of code across **9134** files in the top 5 languages.
 | [XElement-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/XElement-4.3.0.xcframework.zip) | 3.2 MiB | `other` |
 | [XElement-4.3.0.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/XElement-4.3.0.zip) | 2.9 MiB | `other` |
 
+## Distribution status
+
+Reported by **204** distros on [repology.org](https://repology.org/project/lynx). **58** are ✅ on the latest upstream release, **130** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.9.3` | ✅ latest |
+| Debian 14 | `2.9.3` | ✅ latest |
+| Debian 13 | `2.9.2` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.9.2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.9.0rel.0` | ⚠️ outdated |
+| Arch | `2.9.3` | ✅ latest |
+| Homebrew | `2.9.3` | ✅ latest |
+| Fedora rawhide | `2.9.3` | ✅ latest |
+| Nix unstable | `2.9.3` | ✅ latest |
+| Void | `2.9.3` | ✅ latest |
+| Alpine edge | `2.9.3` | ✅ latest |
+| openSUSE Tumbleweed | `2.9.3` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for lynx lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `lynx` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -116,4 +136,4 @@ Install metadata for lynx lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T14:18:28Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:57:22Z._
