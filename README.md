@@ -14,14 +14,14 @@ x install lynx
 
 ## Code insight
 
-Total: **1,853,963** lines of code across **9143** files in the top 5 languages.
+Total: **1,855,385** lines of code across **9145** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 773,614 | 52,317 | 106,988 | 3079 |
-| CHeader | 252,673 | 62,155 | 68,579 | 3779 |
+| Cpp | 774,700 | 52,351 | 107,058 | 3079 |
+| CHeader | 252,829 | 62,173 | 68,614 | 3781 |
 | Json | 178,174 | 0 | 40 | 434 |
-| Java | 169,548 | 20,245 | 25,384 | 1119 |
+| Java | 169,681 | 20,253 | 25,393 | 1119 |
 | Python | 163,415 | 14,986 | 22,538 | 732 |
 
 ## Source
@@ -38,22 +38,22 @@ Total: **1,853,963** lines of code across **9143** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 15,322 · **Forks**: 578 · **Open issues**: 568 · **Contributors**: 131
+- **Stars**: 15,327 · **Forks**: 579 · **Open issues**: 569 · **Contributors**: 132
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 7662 · **Open PRs**: 1217 · **Closed issues**: 272 · **Open issues**: 296 · **Commits**: 6799
+- **Releases**: 31 · **Merged PRs**: 7680 · **Open PRs**: 1215 · **Closed issues**: 272 · **Open issues**: 297 · **Commits**: 6813
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 534 | 188 | 1 | 19 | 340 |
-| last60d | 2026-10-19 | 4 | 1239 | 282 | 8 | 36 | 800 |
-| 90d | 2026-09-19 | 4 | 1669 | 339 | 11 | 40 | 1094 |
-| last180d | 2026-06-21 | 11 | 3410 | 582 | 33 | 112 | 2251 |
-| 360d | 2025-12-23 | 18 | 5739 | 970 | 56 | 154 | 4034 |
-| last720d | 2024-12-28 | 31 | 7657 | 1217 | 271 | 296 | 6799 |
+| 30d | 2026-11-19 | 1 | 518 | 177 | 1 | 19 | 353 |
+| last60d | 2026-10-20 | 4 | 1229 | 274 | 7 | 37 | 814 |
+| 90d | 2026-09-20 | 4 | 1649 | 331 | 11 | 41 | 1108 |
+| last180d | 2026-06-22 | 11 | 3409 | 579 | 33 | 113 | 2265 |
+| 360d | 2025-12-24 | 18 | 5745 | 966 | 56 | 154 | 4048 |
+| last720d | 2024-12-29 | 31 | 7675 | 1215 | 271 | 297 | 6813 |
 
 ## Release assets
 
@@ -108,25 +108,6 @@ Total: **1,853,963** lines of code across **9143** files in the top 5 languages.
 | [XElement-4.3.0.xcframework.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/XElement-4.3.0.xcframework.zip) | 3.2 MiB | `other` |
 | [XElement-4.3.0.zip](https://github.com/lynx-family/lynx/releases/download/4.3.0/XElement-4.3.0.zip) | 2.9 MiB | `other` |
 
-## Distribution status
-
-Reported by **204** distros on [repology.org](https://repology.org/project/lynx). **58** are ✅ on the latest upstream release, **130** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.9.3` | ✅ latest |
-| Debian 14 | `2.9.3` | ✅ latest |
-| Debian 13 | `2.9.2` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.9.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.9.0rel.0` | ⚠️ outdated |
-| Arch | `2.9.3` | ✅ latest |
-| Homebrew | `2.9.3` | ✅ latest |
-| Fedora rawhide | `2.9.3` | ✅ latest |
-| Nix unstable | `2.9.3` | ✅ latest |
-| Void | `2.9.3` | ✅ latest |
-| Alpine edge | `2.9.3` | ✅ latest |
-| openSUSE Tumbleweed | `2.9.3` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for lynx lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `lynx` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -136,4 +117,4 @@ Install metadata for lynx lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:57:22Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:03:24Z._
