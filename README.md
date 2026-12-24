@@ -14,15 +14,15 @@ x install lynx
 
 ## Code insight
 
-Total: **1,861,922** lines of code across **9160** files in the top 5 languages.
+Total: **1,863,912** lines of code across **9167** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 777,245 | 52,731 | 107,295 | 3085 |
-| CHeader | 253,467 | 62,386 | 68,741 | 3786 |
-| Json | 178,273 | 0 | 40 | 435 |
-| Java | 170,483 | 20,364 | 25,484 | 1122 |
-| Python | 163,422 | 14,987 | 22,538 | 732 |
+| Cpp | 778,480 | 52,770 | 107,387 | 3087 |
+| CHeader | 253,607 | 62,403 | 68,773 | 3788 |
+| Json | 178,281 | 0 | 40 | 435 |
+| Java | 170,482 | 20,364 | 25,484 | 1122 |
+| Python | 163,555 | 15,016 | 22,595 | 735 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **1,861,922** lines of code across **9160** files in the top 5 languages.
 ## Release
 
 - **Latest**: `4.3.0` (2026-12-14)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-24
 - **Assets in release**: 48
 
 ## Popularity
 
-- **Stars**: 15,332 · **Forks**: 577 · **Open issues**: 575 · **Contributors**: 134
+- **Stars**: 15,331 · **Forks**: 576 · **Open issues**: 579 · **Contributors**: 134
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 7771 · **Open PRs**: 1242 · **Closed issues**: 272 · **Open issues**: 303 · **Commits**: 6868
+- **Releases**: 31 · **Merged PRs**: 7793 · **Open PRs**: 1255 · **Closed issues**: 272 · **Open issues**: 307 · **Commits**: 6883
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 551 | 181 | 1 | 24 | 300 |
-| last60d | 2026-10-24 | 4 | 1231 | 297 | 5 | 42 | 741 |
-| 90d | 2026-09-24 | 4 | 1637 | 349 | 11 | 46 | 1065 |
-| last180d | 2026-06-26 | 10 | 3406 | 592 | 33 | 118 | 2258 |
-| 360d | 2025-12-28 | 17 | 5790 | 990 | 55 | 159 | 4023 |
-| last720d | 2025-01-02 | 31 | 7766 | 1242 | 271 | 303 | 6868 |
+| 30d | 2026-11-24 | 1 | 547 | 179 | 1 | 27 | 315 |
+| last60d | 2026-10-25 | 3 | 1248 | 310 | 5 | 46 | 756 |
+| 90d | 2026-09-25 | 4 | 1657 | 362 | 11 | 50 | 1080 |
+| last180d | 2026-06-27 | 10 | 3427 | 605 | 33 | 122 | 2273 |
+| 360d | 2025-12-29 | 17 | 5794 | 1001 | 55 | 163 | 4038 |
+| last720d | 2025-01-03 | 31 | 7788 | 1255 | 271 | 307 | 6883 |
 
 ## Release assets
 
@@ -117,4 +117,4 @@ Install metadata for lynx lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:59:05Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:05:14Z._
