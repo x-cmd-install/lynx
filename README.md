@@ -38,7 +38,7 @@ Total: **1,889,242** lines of code across **9194** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 15,335 · **Forks**: 579 · **Open issues**: 584 · **Contributors**: 134
+- **Stars**: 15,339 · **Forks**: 579 · **Open issues**: 584 · **Contributors**: 134
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **1,889,242** lines of code across **9194** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 524 | 182 | 1 | 27 | 324 |
-| last60d | 2026-11-02 | 2 | 1211 | 309 | 5 | 48 | 748 |
-| 90d | 2026-10-03 | 4 | 1723 | 381 | 10 | 54 | 1134 |
-| last180d | 2026-07-05 | 10 | 3458 | 608 | 33 | 125 | 2318 |
-| 360d | 2026-01-06 | 16 | 5847 | 1014 | 54 | 168 | 4085 |
-| last720d | 2025-01-11 | 31 | 7928 | 1278 | 271 | 312 | 6987 |
+| 30d | 2026-12-03 | 1 | 497 | 176 | 1 | 27 | 324 |
+| last60d | 2026-11-03 | 2 | 1187 | 303 | 5 | 47 | 748 |
+| 90d | 2026-10-04 | 4 | 1723 | 381 | 10 | 54 | 1134 |
+| last180d | 2026-07-06 | 10 | 3438 | 608 | 33 | 125 | 2318 |
+| 360d | 2026-01-07 | 16 | 5826 | 1008 | 54 | 168 | 4085 |
+| last720d | 2025-01-12 | 31 | 7928 | 1278 | 271 | 312 | 6987 |
 
 ## Release assets
 
@@ -117,4 +117,4 @@ Install metadata for lynx lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:59:23Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:13:02Z._
